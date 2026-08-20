@@ -6,3 +6,14 @@ node_modules/
 /blob-report/
 /playwright/.cache/
 /playwright/.auth/
+
+# Environment
+.env
+
+# Reports and evidences
+/allure-results/
+/allure-report/
+
+# OS/editor
+.DS_Store
+Thumbs.db
